@@ -1,38 +1,87 @@
-.App {
-  text-align: center;
+/* Reset básico da página */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Container central */
+.app-container {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
-.App-link {
-  color: #61dafb;
+/* Título */
+.titulo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #e2e8f0;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Botão de Toggle (Mount / Unmount) */
+.btn-toggle {
+  background-color: #e11d48;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 32px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-toggle:hover {
+  background-color: #be123c;
+}
+
+.btn-toggle.montar {
+  background-color: #059669;
+}
+
+.btn-toggle.montar:hover {
+  background-color: #047857;
+}
+
+/* Card do Relógio (Slide 12) */
+.relogio-card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 32px 48px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+}
+
+/* Visor numérico */
+.relogio-display {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+/* Mensagem ao desmontar */
+.mensagem-desmontado {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  text-align: center;
+  border: 1px dashed #334155;
+  padding: 20px 30px;
+  border-radius: 12px;
+  background-color: rgba(30, 41, 59, 0.5);
+}
+
+.mensagem-desmontado code {
+  color: #f43f5e;
 }
